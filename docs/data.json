@@ -67,6 +67,58 @@
   "8": [
    {
     "aar": 2026,
+    "uke": 47,
+    "sha": "4fa48a89e0be8086",
+    "sider": [
+     "t8-2026-47-4fa48a89-1.jpg",
+     "t8-2026-47-4fa48a89-2.jpg",
+     "t8-2026-47-4fa48a89-3.jpg"
+    ],
+    "kilde": "https://drive.google.com/file/d/1KsGcraXu0StpMhFP0_HBtsDL7ETyBJvl/view",
+    "navn": "Uke 47 (1).pdf",
+    "hentet": "2026-12-16T18:35+00:00"
+   },
+   {
+    "aar": 2026,
+    "uke": 48,
+    "sha": "6b876f5d994bc2f6",
+    "sider": [
+     "t8-2026-48-6b876f5d-1.jpg",
+     "t8-2026-48-6b876f5d-2.jpg",
+     "t8-2026-48-6b876f5d-3.jpg"
+    ],
+    "kilde": "https://drive.google.com/file/d/19HmarkNDxarIn8olMrwCxvk2Fp7_6B99/view",
+    "navn": "Uke 48 (1).pdf",
+    "hentet": "2026-12-16T18:35+00:00"
+   },
+   {
+    "aar": 2026,
+    "uke": 49,
+    "sha": "3cb1747551748ac3",
+    "sider": [
+     "t8-2026-49-3cb17475-1.jpg",
+     "t8-2026-49-3cb17475-2.jpg",
+     "t8-2026-49-3cb17475-3.jpg"
+    ],
+    "kilde": "https://drive.google.com/file/d/1qbTxQ2YYpJawgZIImFnIoBRpUKuh9uEj/view",
+    "navn": "Uke 49.pdf",
+    "hentet": "2026-12-16T18:35+00:00"
+   },
+   {
+    "aar": 2026,
+    "uke": 50,
+    "sha": "583ad2d7eea32b9d",
+    "sider": [
+     "t8-2026-50-583ad2d7-1.jpg",
+     "t8-2026-50-583ad2d7-2.jpg",
+     "t8-2026-50-583ad2d7-3.jpg"
+    ],
+    "kilde": "https://drive.google.com/file/d/1KTdC8HJD1tX9TTkQtCv6TCqSNbDRqxqy/view",
+    "navn": "Uke 50 (1).pdf",
+    "hentet": "2026-12-16T18:35+00:00"
+   },
+   {
+    "aar": 2026,
     "uke": 51,
     "sha": "2b3ded54bc892f35",
     "sider": [
@@ -80,6 +132,56 @@
    }
   ],
   "10": [
+   {
+    "aar": 2026,
+    "uke": 47,
+    "sha": "43622107da3da313",
+    "sider": [
+     "t10-2026-47-43622107-1.jpg"
+    ],
+    "kilde": "https://drive.google.com/file/d/1oxrBfhoxtGaCLrbmbx6qFeLd9RBUTQZQ/view",
+    "navn": "Uke 47.pdf",
+    "hentet": "2026-12-16T18:35+00:00"
+   },
+   {
+    "aar": 2026,
+    "uke": 48,
+    "sha": "f0e2bd4ed7285339",
+    "sider": [
+     "t10-2026-48-f0e2bd4e-1.jpg",
+     "t10-2026-48-f0e2bd4e-2.jpg",
+     "t10-2026-48-f0e2bd4e-3.jpg"
+    ],
+    "kilde": "https://drive.google.com/file/d/1kpCVKN77K_SXrqtJ0Z5kTKFoTSgJEmqz/view",
+    "navn": "Uke 48.pdf",
+    "hentet": "2026-12-16T18:35+00:00"
+   },
+   {
+    "aar": 2026,
+    "uke": 49,
+    "sha": "9242339b946e5be0",
+    "sider": [
+     "t10-2026-49-9242339b-1.jpg",
+     "t10-2026-49-9242339b-2.jpg",
+     "t10-2026-49-9242339b-3.jpg"
+    ],
+    "kilde": "https://drive.google.com/file/d/1V9YRBCEw_JzFecM3xc8bSyM9UqWQrQ7i/view",
+    "navn": "Uke 49 (1).pdf",
+    "hentet": "2026-12-16T18:35+00:00"
+   },
+   {
+    "aar": 2026,
+    "uke": 50,
+    "sha": "5a4cb062e3c38b42",
+    "sider": [
+     "t10-2026-50-5a4cb062-1.jpg",
+     "t10-2026-50-5a4cb062-2.jpg",
+     "t10-2026-50-5a4cb062-3.jpg"
+    ],
+    "kilde": "https://drive.google.com/file/d/1Ux47ZJhEmuaYt6Z6RntuqbnkIltRefks/view",
+    "navn": "Uke 50 (2).pdf",
+    "hentet": "2026-12-16T18:35+00:00"
+   },
    {
     "aar": 2026,
     "uke": 51,
@@ -96,5 +198,5 @@
   ]
  },
  "varsler": [],
- "oppdatert": "2026-12-16T18:31+00:00"
+ "oppdatert": "2026-12-16T18:35+00:00"
 }
