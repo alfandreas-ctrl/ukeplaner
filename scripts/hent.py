@@ -104,6 +104,7 @@ def les_drive_mappe(mappe: str) -> list[dict]:
         fid, navn = m.group(1), html.unescape(m.group(2)).strip()
         blokk = m.group(0)
         if "/folders/" in blokk:
+            ut.append({"navn": navn, "mappe": fid, "typ": "mappe"})
             continue
         if "docs.google.com/document" in blokk:
             url = f"https://docs.google.com/document/d/{fid}/export?format=pdf"
@@ -127,8 +128,17 @@ def kandidater(trinn: int, side_url: str, idag: dt.date) -> list[dict]:
             except Exception as e:  # noqa: BLE001
                 logg(f"  {trinn}. trinn: klarte ikke lese Drive-mappe {mappe}: {e}")
                 continue
-            logg(f"  {trinn}. trinn: Drive-mappe «{tekst}» har {len(filer)} filer")
+            # Ta også med undermapper for gamle ukebrev
+            for u in [f for f in filer if f["typ"] == "mappe"]:
+                if re.search(r"gaml|tidliger|arkiv", u["navn"], re.I):
+                    try:
+                        filer += les_drive_mappe(u["mappe"])
+                    except Exception as e:  # noqa: BLE001
+                        logg(f"  {trinn}. trinn: klarte ikke lese «{u['navn']}»: {e}")
+            logg(f"  {trinn}. trinn: Drive-mappe «{tekst}» har {len(filer)} elementer")
             for f in filer:
+                if f["typ"] == "mappe":
+                    continue
                 m = UKE_RE.search(f["navn"])
                 if not m or f["typ"] == "fil":
                     continue
