@@ -5,6 +5,9 @@ on:
     - cron: "30 4 * * *"   # 05:30 norsk vintertid
     - cron: "30 15 * * *"  # 16:30 – planer legges ofte ut torsdag/fredag ettermiddag
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "konfig.json", ".github/workflows/**"]
 
 permissions:
   contents: write
