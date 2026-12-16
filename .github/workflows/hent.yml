@@ -1,0 +1,34 @@
+name: Hent ukeplaner
+
+on:
+  schedule:
+    - cron: "30 4 * * *"   # 05:30 norsk vintertid
+    - cron: "30 15 * * *"  # 16:30 – planer legges ofte ut torsdag/fredag ettermiddag
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hent
+  cancel-in-progress: false
+
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer pdftoppm
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Hent planer
+        run: python3 scripts/hent.py
+      - name: Lagre endringer
+        run: |
+          git add -A docs
+          if git diff --cached --quiet; then
+            echo "Ingen nye planer."
+          else
+            git -c user.name="ukeplan-robot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Oppdaterte ukeplaner"
+            git push
+          fi

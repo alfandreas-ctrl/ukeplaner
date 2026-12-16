@@ -1,0 +1,75 @@
+{
+ "skolear": 2026,
+ "trinn_i_skolear": [
+  6,
+  8,
+  10
+ ],
+ "planer": {
+  "6": [
+   {
+    "aar": 2026,
+    "uke": 48,
+    "sha": "63708aadbb52180f",
+    "sider": [
+     "t6-2026-48-63708aad-1.jpg",
+     "t6-2026-48-63708aad-2.jpg",
+     "t6-2026-48-63708aad-3.jpg",
+     "t6-2026-48-63708aad-4.jpg",
+     "t6-2026-48-63708aad-5.jpg"
+    ],
+    "kilde": "https://www.hovagskole.no/files/2026/11/uke_48.pdf",
+    "navn": "Uke 48",
+    "hentet": "2026-12-16T18:23+00:00"
+   },
+   {
+    "aar": 2026,
+    "uke": 49,
+    "sha": "85d1bf10bc64995c",
+    "sider": [
+     "t6-2026-49-85d1bf10-1.jpg",
+     "t6-2026-49-85d1bf10-2.jpg",
+     "t6-2026-49-85d1bf10-3.jpg",
+     "t6-2026-49-85d1bf10-4.jpg",
+     "t6-2026-49-85d1bf10-5.jpg"
+    ],
+    "kilde": "https://www.hovagskole.no/files/2026/11/uke_49_2.pdf",
+    "navn": "Uke 49",
+    "hentet": "2026-12-16T18:23+00:00"
+   },
+   {
+    "aar": 2026,
+    "uke": 50,
+    "sha": "c080f77c097a904b",
+    "sider": [
+     "t6-2026-50-c080f77c-1.jpg",
+     "t6-2026-50-c080f77c-2.jpg"
+    ],
+    "kilde": "https://www.hovagskole.no/files/2026/12/uke_50.pdf",
+    "navn": "Uke 50",
+    "hentet": "2026-12-16T18:23+00:00"
+   },
+   {
+    "aar": 2026,
+    "uke": 51,
+    "sha": "a06ae5e768dd0e4c",
+    "sider": [
+     "t6-2026-51-a06ae5e7-1.jpg",
+     "t6-2026-51-a06ae5e7-2.jpg",
+     "t6-2026-51-a06ae5e7-3.jpg",
+     "t6-2026-51-a06ae5e7-4.jpg"
+    ],
+    "kilde": "https://www.hovagskole.no/files/2026/12/uke_51_1.pdf",
+    "navn": "Uke 51",
+    "hentet": "2026-12-16T18:23+00:00"
+   }
+  ],
+  "8": [],
+  "10": []
+ },
+ "varsler": [
+  "8. trinn: ingen plan for denne uka (uke 51)",
+  "10. trinn: ingen plan for denne uka (uke 51)"
+ ],
+ "oppdatert": "2026-12-16T18:23+00:00"
+}

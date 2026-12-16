@@ -1,0 +1,48 @@
+:root {
+  --bla: #1f5f8b;
+  --lys: #eef4f8;
+  --tekst: #1d232a;
+  --grå: #5b6670;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--tekst);
+  background: #f6f7f8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header {
+  position: sticky; top: 0; z-index: 2;
+  background: var(--bla); color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,.15);
+}
+#faner { display: flex; overflow-x: auto; gap: 4px; padding: 8px 8px 0; }
+#faner button {
+  flex: 1 0 auto; min-width: 72px;
+  border: 0; border-radius: 10px 10px 0 0;
+  background: rgba(255,255,255,.15); color: #fff;
+  font-size: 1.05rem; font-weight: 600; padding: 10px 12px;
+}
+#faner button[aria-pressed="true"] { background: #f6f7f8; color: var(--bla); }
+#ukevalg {
+  display: flex; align-items: center; justify-content: space-between;
+  background: #f6f7f8; color: var(--tekst); padding: 6px 8px;
+}
+#ukevalg button {
+  border: 0; background: var(--lys); color: var(--bla);
+  font-size: 1.4rem; width: 56px; height: 44px; border-radius: 10px;
+}
+#ukevalg button:disabled { opacity: .3; }
+#uketittel { text-align: center; font-weight: 700; font-size: 1.15rem; line-height: 1.2; }
+#uketittel small { display: block; font-weight: 400; font-size: .85rem; color: var(--grå); }
+main { padding: 8px; max-width: 900px; margin: 0 auto; }
+section.barn { margin-bottom: 20px; }
+section.barn h2 {
+  margin: 8px 4px; font-size: 1.25rem; color: var(--bla);
+  display: flex; justify-content: space-between; align-items: baseline;
+}
+section.barn h2 small { font-size: .85rem; color: var(--grå); font-weight: 400; }
+.side { display: block; width: 100%; height: auto; background: #fff; margin-bottom: 8px;
+  border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.info { background: #fff; border-radius: 8px; padding: 14px; color: var(--grå); }
+.info a { color: var(--bla); }
+footer { text-align: center; color: var(--grå); font-size: .8rem; padding: 12px 8px 28px; }
+footer .av { color: #b04a00; font-weight: 600; }
