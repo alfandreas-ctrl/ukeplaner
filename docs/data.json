@@ -64,12 +64,37 @@
     "hentet": "2026-12-16T18:25+00:00"
    }
   ],
-  "8": [],
-  "10": []
+  "8": [
+   {
+    "aar": 2026,
+    "uke": 51,
+    "sha": "2b3ded54bc892f35",
+    "sider": [
+     "t8-2026-51-2b3ded54-1.jpg",
+     "t8-2026-51-2b3ded54-2.jpg",
+     "t8-2026-51-2b3ded54-3.jpg"
+    ],
+    "kilde": "https://drive.google.com/file/d/1E06dorBqAbNxCgtV6-2D4XygxbcsyXNJ/view",
+    "navn": "Uke 51.pdf",
+    "hentet": "2026-12-16T18:31+00:00"
+   }
+  ],
+  "10": [
+   {
+    "aar": 2026,
+    "uke": 51,
+    "sha": "4dc456bc2fb2395c",
+    "sider": [
+     "t10-2026-51-4dc456bc-1.jpg",
+     "t10-2026-51-4dc456bc-2.jpg",
+     "t10-2026-51-4dc456bc-3.jpg"
+    ],
+    "kilde": "https://drive.google.com/file/d/13c7OKCOSQN0H-aTsecrhy62I8Rh2AKTr/view",
+    "navn": "Uke 51.pdf",
+    "hentet": "2026-12-16T18:31+00:00"
+   }
+  ]
  },
- "varsler": [
-  "8. trinn: ingen plan for denne uka (uke 51)",
-  "10. trinn: ingen plan for denne uka (uke 51)"
- ],
- "oppdatert": "2026-12-16T18:25+00:00"
+ "varsler": [],
+ "oppdatert": "2026-12-16T18:31+00:00"
 }
