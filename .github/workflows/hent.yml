@@ -19,8 +19,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Installer pdftoppm
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Installer pdftoppm og Pillow
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils python3-pil
       - name: Hent planer
         run: python3 scripts/hent.py
       - name: Lagre endringer

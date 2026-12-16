@@ -149,6 +149,24 @@ def kandidater(trinn: int, side_url: str, idag: dt.date) -> list[dict]:
     return funnet
 
 
+def beskjær(kilde: Path, mål: Path):
+    """Fjerner hvit marg rundt siden, så teksten blir større på mobilen."""
+    try:
+        from PIL import Image, ImageChops
+    except ImportError:
+        shutil.copy(kilde, mål)
+        return
+    im = Image.open(kilde).convert("RGB")
+    grå = ImageChops.invert(im.convert("L")).point(lambda v: 255 if v > 25 else 0)
+    boks = grå.getbbox()
+    if not boks:  # helt blank side
+        shutil.copy(kilde, mål)
+        return
+    m = 24
+    boks = (max(0, boks[0] - m), max(0, boks[1] - m), min(im.width, boks[2] + m), min(im.height, boks[3] + m))
+    im.crop(boks).save(mål, "JPEG", quality=82, optimize=False)
+
+
 def pdf_til_bilder(pdf: bytes, mål: Path, prefiks: str) -> list[str]:
     with tempfile.TemporaryDirectory() as tmp:
         p = Path(tmp) / "plan.pdf"
@@ -159,7 +177,7 @@ def pdf_til_bilder(pdf: bytes, mål: Path, prefiks: str) -> list[str]:
         navn = []
         for i, s in enumerate(sider, 1):
             n = f"{prefiks}-{i}.jpg"
-            shutil.copy(s, mål / n)
+            beskjær(s, mål / n)
             navn.append(n)
         return navn
 
