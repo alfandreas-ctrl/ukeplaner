@@ -129,6 +129,18 @@
     "kilde": "https://drive.google.com/file/d/1E06dorBqAbNxCgtV6-2D4XygxbcsyXNJ/view",
     "navn": "Uke 51.pdf",
     "hentet": "2026-12-16T18:31+00:00"
+   },
+   {
+    "aar": 2027,
+    "uke": 1,
+    "sha": "500c9ba10c36ac1b",
+    "sider": [
+     "t8-2027-01-500c9ba1-1.jpg",
+     "t8-2027-01-500c9ba1-2.jpg"
+    ],
+    "kilde": "https://drive.google.com/file/d/1K0T9RiAfPxmYmstqfaIrFWrQZBDJ-uZ3/view",
+    "navn": "Uke 1.pdf",
+    "hentet": "2026-12-17T15:32+00:00"
    }
   ],
   "10": [
@@ -198,5 +210,5 @@
   ]
  },
  "varsler": [],
- "oppdatert": "2026-12-16T18:35+00:00"
+ "oppdatert": "2026-12-17T15:33+00:00"
 }
