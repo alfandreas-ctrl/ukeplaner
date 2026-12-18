@@ -62,6 +62,19 @@
     "kilde": "https://www.hovagskole.no/files/2026/12/uke_51_1.pdf",
     "navn": "Uke 51",
     "hentet": "2026-12-16T18:25+00:00"
+   },
+   {
+    "aar": 2027,
+    "uke": 1,
+    "sha": "4fa0aaa4a855b785",
+    "sider": [
+     "t6-2027-01-4fa0aaa4-1.jpg",
+     "t6-2027-01-4fa0aaa4-2.jpg",
+     "t6-2027-01-4fa0aaa4-3.jpg"
+    ],
+    "kilde": "https://www.hovagskole.no/files/2026/12/uke_1.pdf",
+    "navn": "Uke 1",
+    "hentet": "2026-12-18T15:32+00:00"
    }
   ],
   "8": [
@@ -210,5 +223,5 @@
   ]
  },
  "varsler": [],
- "oppdatert": "2026-12-17T15:33+00:00"
+ "oppdatert": "2026-12-18T15:32+00:00"
 }
