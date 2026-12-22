@@ -80,19 +80,6 @@
   "8": [
    {
     "aar": 2026,
-    "uke": 47,
-    "sha": "4fa48a89e0be8086",
-    "sider": [
-     "t8-2026-47-4fa48a89-1.jpg",
-     "t8-2026-47-4fa48a89-2.jpg",
-     "t8-2026-47-4fa48a89-3.jpg"
-    ],
-    "kilde": "https://drive.google.com/file/d/1KsGcraXu0StpMhFP0_HBtsDL7ETyBJvl/view",
-    "navn": "Uke 47 (1).pdf",
-    "hentet": "2026-12-16T18:35+00:00"
-   },
-   {
-    "aar": 2026,
     "uke": 48,
     "sha": "6b876f5d994bc2f6",
     "sider": [
@@ -159,17 +146,6 @@
   "10": [
    {
     "aar": 2026,
-    "uke": 47,
-    "sha": "43622107da3da313",
-    "sider": [
-     "t10-2026-47-43622107-1.jpg"
-    ],
-    "kilde": "https://drive.google.com/file/d/1oxrBfhoxtGaCLrbmbx6qFeLd9RBUTQZQ/view",
-    "navn": "Uke 47.pdf",
-    "hentet": "2026-12-16T18:35+00:00"
-   },
-   {
-    "aar": 2026,
     "uke": 48,
     "sha": "f0e2bd4ed7285339",
     "sider": [
@@ -227,5 +203,5 @@
   "8. trinn: ingen plan for denne uka (uke 52)",
   "10. trinn: ingen plan for denne uka (uke 52)"
  ],
- "oppdatert": "2026-12-21T04:34+00:00"
+ "oppdatert": "2026-12-22T04:33+00:00"
 }
