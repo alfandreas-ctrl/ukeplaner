@@ -9,21 +9,6 @@
   "6": [
    {
     "aar": 2026,
-    "uke": 48,
-    "sha": "63708aadbb52180f",
-    "sider": [
-     "t6-2026-48-63708aad-1.jpg",
-     "t6-2026-48-63708aad-2.jpg",
-     "t6-2026-48-63708aad-3.jpg",
-     "t6-2026-48-63708aad-4.jpg",
-     "t6-2026-48-63708aad-5.jpg"
-    ],
-    "kilde": "https://www.hovagskole.no/files/2026/11/uke_48.pdf",
-    "navn": "Uke 48",
-    "hentet": "2026-12-16T18:25+00:00"
-   },
-   {
-    "aar": 2026,
     "uke": 49,
     "sha": "85d1bf10bc64995c",
     "sider": [
@@ -80,19 +65,6 @@
   "8": [
    {
     "aar": 2026,
-    "uke": 48,
-    "sha": "6b876f5d994bc2f6",
-    "sider": [
-     "t8-2026-48-6b876f5d-1.jpg",
-     "t8-2026-48-6b876f5d-2.jpg",
-     "t8-2026-48-6b876f5d-3.jpg"
-    ],
-    "kilde": "https://drive.google.com/file/d/19HmarkNDxarIn8olMrwCxvk2Fp7_6B99/view",
-    "navn": "Uke 48 (1).pdf",
-    "hentet": "2026-12-16T18:35+00:00"
-   },
-   {
-    "aar": 2026,
     "uke": 49,
     "sha": "3cb1747551748ac3",
     "sider": [
@@ -146,19 +118,6 @@
   "10": [
    {
     "aar": 2026,
-    "uke": 48,
-    "sha": "f0e2bd4ed7285339",
-    "sider": [
-     "t10-2026-48-f0e2bd4e-1.jpg",
-     "t10-2026-48-f0e2bd4e-2.jpg",
-     "t10-2026-48-f0e2bd4e-3.jpg"
-    ],
-    "kilde": "https://drive.google.com/file/d/1kpCVKN77K_SXrqtJ0Z5kTKFoTSgJEmqz/view",
-    "navn": "Uke 48.pdf",
-    "hentet": "2026-12-16T18:35+00:00"
-   },
-   {
-    "aar": 2026,
     "uke": 49,
     "sha": "9242339b946e5be0",
     "sider": [
@@ -203,5 +162,5 @@
   "8. trinn: ingen plan for denne uka (uke 53)",
   "10. trinn: ingen plan for denne uka (uke 53)"
  ],
- "oppdatert": "2026-12-28T04:37+00:00"
+ "oppdatert": "2026-12-29T04:43+00:00"
 }
